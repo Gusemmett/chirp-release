@@ -1,22 +1,8 @@
 # Chirp releases
 
-The built software of [Chirp](https://docs.emmettrobotics.com), the synchronised global-shutter camera for motion capture and robotics. This repository holds only releases: the host programs and the camera images. The source is not here.
+The built software of [Chirp](https://doc.emmettrobotics.com), the synchronised global-shutter camera for motion capture and robotics. This repository holds only releases: the host programs and the camera images. The source is not here.
 
 A new release comes from each nightly build. The newest is always at [Releases → Latest](../../releases/latest).
-
-## Documentation
-
-The full documentation is at **<https://docs.emmettrobotics.com>**.
-
-| Page | What |
-| --- | --- |
-| [Install the host software](https://docs.emmettrobotics.com/start/install.html) | The install script, its settings, and the update. |
-| [The software](https://docs.emmettrobotics.com/start/software.html) | The programs, the data path and the rules of all commands. |
-| [First run with no camera](https://docs.emmettrobotics.com/start/first-run.html) | The demo with emulated cameras, step by step. |
-| [Update the cameras](https://docs.emmettrobotics.com/operate/update.html) | Put a new camera image on the cameras. |
-| [CLI commands](https://docs.emmettrobotics.com/reference/cli.html) | Each command of `chirp`, with its JSON output. |
-| [HTTP API](https://docs.emmettrobotics.com/reference/http-api.html) | The API of the daemon. |
-| [Fault codes](https://docs.emmettrobotics.com/operate/faults.html) | What to do at each fault code. |
 
 ## Install the host software
 
